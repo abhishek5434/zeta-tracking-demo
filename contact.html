@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact | Zeta Home Decor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- ZMP Pixel -->
+  <script async type="text/javascript">
+    function zync_call() {
+        var z = document.createElement("script");
+        var zmpID="seth-internal";
+        var custom1="";
+        var custom2="";
+        var custom3="";
+        var custom4="";
+        var custom5="";
+        var z_src = "https://live.rezync.com/sync?c=16b6410431b6374e780104abb0443ca8&p=9f35a1ed947ec66e761f1afd9abaa9bb&k=seth-internal-pixel-2553&zmpID="+zmpID+"&custom1="+custom1+"&custom2="+custom2+"&custom3="+custom3+"&custom4="+custom4+"&custom5="+custom5;
+        z.setAttribute("src", z_src);
+        document.body.appendChild(z);
+    }
+
+    if (['complete', 'interactive'].indexOf(document.readyState) >= 0) {
+        zync_call();
+    } else {
+        window.addEventListener("DOMContentLoaded", function(){
+            zync_call();
+        });
+    }
+</script>
+</head>
+<body data-page="contact">
+  <header>
+    <div class="logo">Zeta Home Decor</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="product-detail.html">Featured Product</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Contact Us</h1>
+    <p style="color: #6b7280; margin-bottom: 1rem;">
+      Submit this form and we’ll treat it as a lead-generation event. The email and name
+      are sent to ZMP for profile creation and campaign targeting.
+    </p>
+
+    <form id="contactForm">
+      <div class="field">
+        <label for="name">Name (optional)</label>
+        <input id="name" type="text" placeholder="Your name" />
+      </div>
+
+      <div class="field">
+        <label for="email">Email <span style="color: red;">*</span></label>
+        <input id="email" type="email" placeholder="you@example.com" required />
+      </div>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="How can we help?"></textarea>
+      </div>
+
+      <button type="submit" class="btn-primary">Submit</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 Zeta Home Decor · Demo site for ZMP Pixel tracking by Abhishek Raj</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
